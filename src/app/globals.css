@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+/* Brand font: Inter, self-hosted (same files as the CrewConnect admin panel). */
+@font-face{font-family:"Inter";font-weight:400;font-style:normal;font-display:swap;src:url(/assets/fonts/Inter-400-latin.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:500;font-style:normal;font-display:swap;src:url(/assets/fonts/Inter-500-latin.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:600;font-style:normal;font-display:swap;src:url(/assets/fonts/Inter-600-latin.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:700;font-style:normal;font-display:swap;src:url(/assets/fonts/Inter-700-latin.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:800;font-style:normal;font-display:swap;src:url(/assets/fonts/Inter-800-latin.woff2) format("woff2")}
+
+@theme {
+  --color-p50: #f6f3ff; --color-p100: #efeafe; --color-p200: #ddd0fb; --color-p600: #7c3aed; --color-p700: #6527c8; --color-p900: #3e1a86;
+  --color-ink: #1a1820; --color-ink2: #4a4656; --color-ink3: #615c6d; --color-line: #e0d9ee; --color-err: #b42318; --color-ok: #367a22;
+  --font-sans: Inter, ui-sans-serif, system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+html { color: var(--color-ink); background: #efeafb; }
+body {
+  font-family: var(--font-sans); -webkit-font-smoothing: antialiased; min-height: 100dvh;
+  background:
+    radial-gradient(60% 45% at 8% -5%, rgba(124,58,237,.22), transparent 70%),
+    radial-gradient(50% 40% at 100% 0%, rgba(95,168,52,.16), transparent 70%),
+    radial-gradient(60% 50% at 50% 110%, rgba(147,102,245,.18), transparent 70%),
+    linear-gradient(180deg, #f3effc 0%, #ebe5f9 100%);
+  background-attachment: fixed;
+}
+.card { background: rgba(255,255,255,.86); border: 1px solid rgba(255,255,255,.95); box-shadow: 0 30px 60px -34px rgba(62,26,134,.45), 0 2px 6px rgba(62,26,134,.05); backdrop-filter: blur(18px); border-radius: 28px; }
+.inp { width: 100%; min-height: 52px; border-radius: 16px; border: 1px solid var(--color-line); background: #fff; padding: 0 16px; font-size: 16px; outline: none; transition: border-color .15s, box-shadow .15s; }
+.inp:focus-visible { border-color: var(--color-p600); box-shadow: 0 0 0 4px rgba(124,58,237,.15); }
+.btn { min-height: 52px; border-radius: 16px; padding: 0 24px; font-weight: 600; font-size: 15px; cursor: pointer; transition: opacity .15s, transform .1s, box-shadow .15s; }
+.btn:focus-visible { outline: 3px solid rgba(124,58,237,.45); outline-offset: 2px; }
+.btn:active:not(:disabled) { transform: scale(.98); }
+.btn-p { background: linear-gradient(180deg, #8a4df2, #7c3aed); color: #fff; box-shadow: 0 12px 24px -12px rgba(124,58,237,.8); }
+.btn-p:hover:not(:disabled) { box-shadow: 0 16px 28px -12px rgba(124,58,237,.9); }
+.btn-s { background: #fff; border: 1px solid var(--color-line); color: var(--color-ink); }
+.btn-s:hover:not(:disabled) { border-color: var(--color-p600); }
+.btn:disabled { opacity: .55; cursor: not-allowed; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
